@@ -1,0 +1,6 @@
+# Forcer tous les fichiers texte en LF au moment du commit
+* text=auto eol=lf
+
+# Garder les fichiers binaires intacts
+*.png binary
+*.jpg binary

@@ -1,0 +1,15 @@
+[package]
+name = "leasers"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Le moteur asynchrone
+tokio = { version = "1", features = ["full"] }
+# Pour transformer les octets en struct sans pleurer
+deku = "0.16"
+# Pour ton API "User Friendly"
+axum = "0.7"
+# Pour la sérialisation (config et API)
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
